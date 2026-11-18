@@ -4,6 +4,18 @@ All notable changes to the Magna Plugin SDK are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This package follows [Semantic Versioning](https://semver.org).
 
+## [1.9.0] — unreleased
+
+### Added
+
+- `RemovesSiteKitRows` — an optional companion to `SiteKitSection`
+  (`keep()`, `remove()`) so a theme's demo content can be taken back out of
+  a site. Magna core offers this when a theme is removed or switched, and
+  hands a section only rows its own `diff()` reports as untouched; `keep()`
+  lets the section hold back a row it must not lose (a form with
+  submissions). A separate interface rather than new `SiteKitSection`
+  methods, so every existing section stays loadable.
+
 ## [1.8.0] — 2026-10-19
 
 ### Added

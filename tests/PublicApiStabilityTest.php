@@ -38,6 +38,7 @@ final class PublicApiStabilityTest extends TestCase
             'Magna\Contracts\RegistersCaptchaSurfaces' => ['captchaSurfaces'],
             'Magna\Contracts\RegistersSiteKitSections' => ['siteKitSections'],
             'Magna\Contracts\SiteKitSection' => ['key', 'export', 'diff', 'apply'],
+            'Magna\Contracts\RemovesSiteKitRows' => ['keep', 'remove'],
         ];
     }
 

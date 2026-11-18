@@ -160,6 +160,7 @@ Implement any of these interfaces on your entry class:
 | `RegistersDynamicTags` | `dynamicTags()` | Live values page fields can bind to |
 | `RegistersDisplayConditions` | `displayConditions()` | Show/hide rules for page nodes |
 | `RegistersSiteKitSections` | `siteKitSections()` | Plugin entities carried in a site-kit export |
+| `RemovesSiteKitRows` | `keep()`, `remove()` | Optional, on a `SiteKitSection`: take a theme's untouched demo rows back out |
 
 `ProvidesFrontendPages`, `RegistersBlocks`, `RegistersDataSources`,
 `RegistersDynamicTags` and `RegistersDisplayConditions` reference definition
