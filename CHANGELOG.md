@@ -4,7 +4,7 @@ All notable changes to the Magna Plugin SDK are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This package follows [Semantic Versioning](https://semver.org).
 
-## [1.9.0] — unreleased
+## [1.9.0] — 2026-11-19
 
 ### Added
 
