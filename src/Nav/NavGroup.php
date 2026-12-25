@@ -13,12 +13,17 @@ final class NavGroup
     /** @var list<NavItem> */
     private array $items = [];
 
+    /**
+     * @param  string  $icon  A Blade Icons name including its set prefix, e.g.
+     *                        "heroicon-o-book-open". Core hands it to Filament
+     *                        as is, and an unprefixed name cannot be resolved.
+     */
     public function __construct(
         public readonly string $label,
-        public readonly string $icon = 'puzzle-piece',
+        public readonly string $icon = 'heroicon-o-puzzle-piece',
     ) {}
 
-    public static function make(string $label, string $icon = 'puzzle-piece'): self
+    public static function make(string $label, string $icon = 'heroicon-o-puzzle-piece'): self
     {
         return new self($label, $icon);
     }

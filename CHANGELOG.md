@@ -14,6 +14,9 @@ This package follows [Semantic Versioning](https://semver.org).
   handles, the shape core reads.
 - `HandlesPersonalData::erasePersonalData()` docblock: core calls it before it
   anonymises the user record, not after.
+- `NavGroup` default icon is now `heroicon-o-puzzle-piece`. The unprefixed
+  `puzzle-piece` cannot be resolved by Filament and fails when the sidebar
+  renders. Documentation examples use prefixed names too.
 
 ## [1.9.0] — 2026-11-19
 

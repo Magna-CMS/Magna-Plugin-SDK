@@ -53,7 +53,7 @@ use Magna\Admin\Nav\NavItem;
 
 public function adminNavigation(): NavGroup
 {
-    return NavGroup::make('Blog', 'book-open')->items([
+    return NavGroup::make('Blog', 'heroicon-o-book-open')->items([
         NavItem::page('Posts', 'filament.admin.resources.blog-posts.index')->can('blog.posts.view'),
         NavItem::resource(\Acme\Blog\Filament\CategoryResource::class),
     ]);

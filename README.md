@@ -80,7 +80,7 @@ class BlogPlugin extends Plugin implements RegistersAdminNavigation
 
     public function adminNavigation(): NavGroup
     {
-        return NavGroup::make('Blog', 'book-open')->items([
+        return NavGroup::make('Blog', 'heroicon-o-book-open')->items([
             NavItem::page('Posts', 'filament.admin.resources.blog-posts.index')
                 ->can('blog.posts.view'),
         ]);
