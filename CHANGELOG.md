@@ -12,6 +12,8 @@ This package follows [Semantic Versioning](https://semver.org).
   already reads.
 - Manifest schema: accept `provides.contentTypes` as a list of content type
   handles, the shape core reads.
+- `HandlesPersonalData::erasePersonalData()` docblock: core calls it before it
+  anonymises the user record, not after.
 
 ## [1.9.0] — 2026-11-19
 
