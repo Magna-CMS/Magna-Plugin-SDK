@@ -1,5 +1,7 @@
 # Magna Plugin SDK
 
+**[Website](https://magna.jrstudios.dev) · [Documentation](https://magna.jrstudios.dev/docs)**
+
 <p>
   <img src="https://img.shields.io/badge/version-v1.9.0-orange?style=flat-square" alt="v1.9.0">
   <img src="https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3+">
