@@ -10,6 +10,8 @@ This package follows [Semantic Versioning](https://semver.org).
 
 - Manifest schema: allow `icon` and `uninstall.settingsGroups`, which core
   already reads.
+- Manifest schema: accept `provides.contentTypes` as a list of content type
+  handles, the shape core reads.
 
 ## [1.9.0] — 2026-11-19
 

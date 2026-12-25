@@ -51,6 +51,15 @@ final class ManifestSchemaTest extends TestCase
         $this->assertSame(['type' => 'string'], $uninstall['properties']['settingsGroups']['items']);
     }
 
+    public function test_provides_allows_a_list_of_content_type_handles(): void
+    {
+        $provides = $this->property('provides');
+
+        $this->assertSame('array', $provides['properties']['contentTypes']['type']);
+        $this->assertSame(['type' => 'string'], $provides['properties']['contentTypes']['items']);
+        $this->assertSame(['type' => 'boolean'], $provides['additionalProperties']);
+    }
+
     /** @return array<string, mixed> */
     private function property(string $name): array
     {

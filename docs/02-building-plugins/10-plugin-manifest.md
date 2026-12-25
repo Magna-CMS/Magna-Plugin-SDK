@@ -18,7 +18,7 @@ uses to load, order, secure and validate the plugin. It is validated against
 | `compat.php` | no | PHP constraint, e.g. `^8.3` (defaults to `^8.3`). |
 | `entry` | yes | Fully-qualified entry class extending `Magna\Plugins\Plugin`. |
 | `permissions` | yes | Dot-separated permission keys, e.g. `blog.posts.view`. May be empty. |
-| `provides` | no | Capability hints surfaced in the admin UI. |
+| `provides` | no | Capability hints (booleans), plus `contentTypes`: a list of content type handles the plugin owns. |
 | `uninstall` | no | What to drop on `uninstall --purge` (`tables`, `contentTypes`, `settingsGroups`). |
 | `icon` | no | Relative path to a square icon (svg/png/jpg/jpeg/webp) inside the plugin. No `..`, leading `/` or URL. |
 | `requires` | no | Hard dependencies: plugin name → SemVer constraint. See [dependencies](/docs/plugin-dependencies). |

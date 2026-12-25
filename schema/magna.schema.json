@@ -39,7 +39,14 @@
         },
         "provides": {
             "type": "object",
-            "description": "Optional capability hints surfaced in the admin UI.",
+            "description": "Optional capability hints.",
+            "properties": {
+                "contentTypes": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Handles of content types the plugin owns. Core merges these with the types found in schemas/."
+                }
+            },
             "additionalProperties": { "type": "boolean" }
         },
         "permissions": {
