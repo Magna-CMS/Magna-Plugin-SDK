@@ -15,18 +15,18 @@ final class NavTest extends TestCase
         $group = NavGroup::make('Blog');
 
         $this->assertSame('Blog', $group->label);
-        $this->assertSame('puzzle-piece', $group->icon);
+        $this->assertSame('heroicon-o-puzzle-piece', $group->icon);
         $this->assertSame([], $group->getItems());
     }
 
     public function test_nav_group_items_is_immutable(): void
     {
-        $group = NavGroup::make('Blog', 'book-open');
+        $group = NavGroup::make('Blog', 'heroicon-o-book-open');
         $withItems = $group->items([NavItem::page('Posts', 'blog.posts')]);
 
         $this->assertCount(0, $group->getItems(), 'original group must be unchanged');
         $this->assertCount(1, $withItems->getItems());
-        $this->assertSame('book-open', $withItems->icon);
+        $this->assertSame('heroicon-o-book-open', $withItems->icon);
     }
 
     public function test_nav_item_page(): void

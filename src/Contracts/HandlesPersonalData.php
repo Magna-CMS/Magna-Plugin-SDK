@@ -33,8 +33,9 @@ interface HandlesPersonalData
 
     /**
      * Permanently delete or anonymise all personal data this plugin holds for
-     * the given user. Called by magna:privacy:erase after the core user record
-     * has been anonymised.
+     * the given user. Called by magna:privacy:erase before core revokes the
+     * user's API tokens and anonymises the user record, so the user's original
+     * attributes are still readable here.
      */
     public function erasePersonalData(Authenticatable $user): void;
 }

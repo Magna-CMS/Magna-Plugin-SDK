@@ -20,6 +20,11 @@
         },
         "author": { "type": "string" },
         "license": { "type": "string" },
+        "icon": {
+            "type": "string",
+            "pattern": "^$|^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+\\.(svg|png|jpe?g|webp)$",
+            "description": "Relative path to a square icon (svg/png/jpg/jpeg/webp) inside the plugin. No \"..\", no leading \"/\", no URL."
+        },
         "compat": {
             "type": "object",
             "required": ["magna"],
@@ -34,7 +39,14 @@
         },
         "provides": {
             "type": "object",
-            "description": "Optional capability hints surfaced in the admin UI.",
+            "description": "Optional capability hints.",
+            "properties": {
+                "contentTypes": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Handles of content types the plugin owns. Core merges these with the types found in schemas/."
+                }
+            },
             "additionalProperties": { "type": "boolean" }
         },
         "permissions": {
@@ -50,7 +62,12 @@
             "description": "What to clean up on uninstall --purge.",
             "properties": {
                 "tables": { "type": "array", "items": { "type": "string" } },
-                "contentTypes": { "type": "array", "items": { "type": "string" } }
+                "contentTypes": { "type": "array", "items": { "type": "string" } },
+                "settingsGroups": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "description": "Settings groups the plugin owns; their rows are deleted on purge. Core groups are ignored."
+                }
             }
         },
         "requires": {
